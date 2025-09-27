@@ -1,0 +1,36 @@
+Cara membuat repository
+
+BROWSER
+-masuk ke github di browser
+-klik profile
+-masuk ke repository lalu klik "new"
+-buat name nya"TI-Channel"
+-ubah ke public
+-lalu klik "create repository"
+
+FOLDER
+-Buat folder terserah mau dmna aja
+-dalam folder itu buat folder lagi dengan nama "Tutorial-git"
+-masuk ke dalam folder tutorial git lalu klik kanan
+-lalu klik open git bash here
+-lalu muncul lah terminal ketikkan "code ."(spasi yh gys) , maka langsung masuk ke visual code.
+
+VISUAL CODE
+-lihat sebelah kanan new file
+-buat namanya cnth"tutorial git"
+-buat apapun di dalam nya cnth "isinya cara membuat repository"
+-lalu klik "ctrl + ~" lalu muncullah terminal di bawahnya
+
+TERMINAL
+-ketikkan "git init" enter
+-ketikkan " git add ." enter
+-ketikkan "git commit -m "first commit"" enter
+-ketikkan "git branch -M main" enter
+-ketikkan "git remote add origin https://github.com/rahmastr/TI-Channel.git" enter (sesuaikan yh gys,lihat aja di repository browser yang kalian buat )
+-ketikkan "git push -u origin main" enter
+
+-refresh di baagian repository yang kalian buat
+-End!!
+
+
+
